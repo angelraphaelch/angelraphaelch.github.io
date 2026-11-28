@@ -93,10 +93,10 @@
   "contact": {
     "title": "اتصل بنا",
     "subtitle": "نحن هنا لخدمتكم ونرحب بكم في أي وقت.",
-    "address": "الهانوفيل، الإسكندرية (مؤقت)",
+    "address": "الإسكندرية، العجمي، الهانوفيل، شارع ورشة البلاط",
     "phones": ["01200740017"],
     "email": "",
-    "facebook": "",
-    "mapUrl": ""
+    "facebook": "https://www.facebook.com/share/1Cjme3xL35/",
+    "mapUrl": "https://maps.app.goo.gl/RbxESVNno9t7SysPA"
   }
 }
