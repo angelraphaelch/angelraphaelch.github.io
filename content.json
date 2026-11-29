@@ -71,16 +71,20 @@
     ],
     "gallery": [
       {
-        "photo": "10-church-exterior-CPuYC9H_.jpg",
+        "photo": "7-church-courtyard-new.jpg",
         "caption": "الكنيسة من الخارج"
+      },
+      {
+        "photo": "8-church-interior-wide.jpg",
+        "caption": "الكنيسة من الداخل"
+      },
+      {
+        "photo": "9-church-interior-lights.jpg",
+        "caption": "زينة الإضاءة داخل الكنيسة"
       },
       {
         "photo": "11-hero-interior-C7w-IzIV.jpg",
         "caption": "الهيكل والأيقونات"
-      },
-      {
-        "photo": "12-prayer-meeting-DayUVepp.jpg",
-        "caption": "الصلاة والاجتماعات"
       }
     ]
   },
