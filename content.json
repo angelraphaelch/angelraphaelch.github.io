@@ -322,6 +322,10 @@
             "target": "schools"
           },
           {
+            "label": "الخدمات العامة",
+            "target": "general"
+          },
+          {
             "label": "خدمات وأنشطة الكنيسة",
             "target": "services"
           },
@@ -411,6 +415,39 @@
         "text": "لدراسة الكتاب المقدس",
         "link": "https://www.facebook.com/share/1FN88M5jij/",
         "linkLabel": "فيسبوك"
+      }
+    ]
+  },
+  "general": {
+    "title": "الخدمات العامة",
+    "items": [
+      {
+        "name": "مركز مفرح القلوب التعليمي",
+        "icon": "school"
+      },
+      {
+        "name": "عيادات مفرح القلوب التخصصية",
+        "icon": "heart"
+      },
+      {
+        "name": "المكتبة",
+        "icon": "book"
+      },
+      {
+        "name": "المنفذ",
+        "icon": "map"
+      },
+      {
+        "name": "المعرض",
+        "icon": "church"
+      },
+      {
+        "name": "حضانة كوجي كوجي",
+        "icon": "users"
+      },
+      {
+        "name": "مكتب العضوية الكنسية",
+        "icon": "users"
       }
     ]
   }
