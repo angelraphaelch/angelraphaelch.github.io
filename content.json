@@ -7,7 +7,7 @@
     "logo": "2-logo-badge.jpg"
   },
   "previewBanner": {
-    "show": true,
+    "show": false,
     "text": "نسخة معاينة: كل النصوص والصور مؤقتة لحد ما المحتوى الحقيقي يوصل."
   },
   "ticker": [
@@ -41,10 +41,6 @@
     }
   ],
   "sideTabs": [
-    {
-      "label": "البث المباشر",
-      "target": "live"
-    },
     {
       "label": "مواعيد القداسات",
       "target": "meetings"
@@ -252,28 +248,27 @@
   },
   "priests": {
     "title": "كهنة الكنيسة",
-    "subtitle": "خدام الكنيسة وآباؤها",
     "list": [
       {
         "title": "القمص",
         "name": "بولا حليم",
         "ordination": "٣١ مارس ٢٠٠٥",
         "kamsia": "٢٣ نوفمبر ٢٠٢٤",
-        "photo": "1-pr-paula.jpg"
+        "photo": "3-pr-paula-c.jpg"
       },
       {
         "title": "القس",
         "name": "طوبيا فرج",
         "ordination": "٣ يونيو ٢٠١٢",
         "kamsia": "",
-        "photo": "2-pr-tobia.jpg"
+        "photo": "4-pr-tobia-c.jpg"
       },
       {
         "title": "القس",
         "name": "كاراس جمال",
         "ordination": "١٥ فبراير ٢٠١٨",
         "kamsia": "",
-        "photo": "3-pr-karas.jpg"
+        "photo": "5-pr-karas-c.jpg"
       },
       {
         "title": "القس",
@@ -325,10 +320,6 @@
           {
             "label": "مواعيد القداسات",
             "target": "meetings"
-          },
-          {
-            "label": "البث المباشر",
-            "target": "live"
           }
         ]
       },
