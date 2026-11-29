@@ -314,6 +314,14 @@
         "label": "خدمات الكنيسة",
         "children": [
           {
+            "label": "خدمات التربية الكنسية",
+            "target": "education"
+          },
+          {
+            "label": "المدارس",
+            "target": "schools"
+          },
+          {
             "label": "خدمات وأنشطة الكنيسة",
             "target": "services"
           },
@@ -326,6 +334,81 @@
       {
         "label": "اتصل بنا",
         "target": "contact"
+      }
+    ]
+  },
+  "education": {
+    "title": "خدمات التربية الكنسية",
+    "subtitle": "أيام ومواعيد الخدمات",
+    "items": [
+      {
+        "name": "خدمة ابتدائي",
+        "icon": "school",
+        "days": "الجمعة",
+        "time": "من ٩ صباحًا إلى ١١ صباحًا"
+      },
+      {
+        "name": "خدمة إعدادي",
+        "icon": "school",
+        "days": "الجمعة",
+        "time": "من ١١ صباحًا إلى ١ ظهرًا"
+      },
+      {
+        "name": "خدمة ثانوي",
+        "icon": "school",
+        "days": "الجمعة",
+        "time": "من ١١ صباحًا إلى ١ ظهرًا"
+      },
+      {
+        "name": "خدمة شباب",
+        "icon": "users",
+        "days": "الجمعة",
+        "time": "من ٦:٣٠ مساءً إلى ٩ مساءً",
+        "link": "https://www.facebook.com/share/1JyxXTjVEv/",
+        "linkLabel": "فيسبوك"
+      },
+      {
+        "name": "اجتماع الرجال",
+        "icon": "users",
+        "days": "الأحد",
+        "time": "من ٦:٣٠ مساءً إلى ٩ مساءً"
+      },
+      {
+        "name": "اجتماع السيدات",
+        "icon": "heart",
+        "days": "الأربعاء",
+        "time": "من ٦:٣٠ مساءً إلى ٩ مساءً"
+      },
+      {
+        "name": "اجتماع حديثي الزواج",
+        "icon": "heart",
+        "days": "الخميس",
+        "time": "من ٦:٣٠ مساءً إلى ٩ مساءً"
+      }
+    ]
+  },
+  "schools": {
+    "title": "المدارس",
+    "subtitle": "مدارس الكنيسة",
+    "items": [
+      {
+        "name": "مدرسة السمائيين",
+        "icon": "school",
+        "text": "للشمامسة",
+        "link": "https://www.facebook.com/share/1JEdTdzN3w/",
+        "linkLabel": "فيسبوك"
+      },
+      {
+        "name": "مدرسة بي اوؤيني",
+        "icon": "school",
+        "text": "لإعداد الخدام"
+      },
+      {
+        "name": "مدرسة بي لوغوس",
+        "icon": "book",
+        "text": "لدراسة الكتاب المقدس",
+        "link": "https://www.facebook.com/share/1FN88M5jij/",
+        "linkLabel": "فيسبوك"
       }
     ]
   }
