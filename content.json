@@ -283,5 +283,59 @@
         "photo": "4-pr-makar.jpg"
       }
     ]
+  },
+  "drawer": {
+    "items": [
+      {
+        "label": "الرئيسية",
+        "target": "top"
+      },
+      {
+        "label": "عن الكنيسة",
+        "children": [
+          {
+            "label": "نبذة عن الكنيسة",
+            "target": "about"
+          },
+          {
+            "label": "كهنة الكنيسة",
+            "target": "priests"
+          },
+          {
+            "label": "تاريخ الكنيسة",
+            "target": "timeline"
+          },
+          {
+            "label": "شفيع الكنيسة",
+            "target": "patron"
+          }
+        ]
+      },
+      {
+        "label": "أخبار الكنيسة",
+        "target": "news"
+      },
+      {
+        "label": "خدمات الكنيسة",
+        "children": [
+          {
+            "label": "خدمات وأنشطة الكنيسة",
+            "target": "services"
+          },
+          {
+            "label": "مواعيد القداسات",
+            "target": "meetings"
+          },
+          {
+            "label": "البث المباشر",
+            "target": "live"
+          }
+        ]
+      },
+      {
+        "label": "اتصل بنا",
+        "target": "contact"
+      }
+    ]
   }
 }
