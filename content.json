@@ -75,16 +75,12 @@
         "caption": "الكنيسة من الخارج"
       },
       {
-        "photo": "8-church-interior-wide.jpg",
+        "photo": "3-church-interior-chandelier.jpg",
         "caption": "الكنيسة من الداخل"
       },
       {
-        "photo": "9-church-interior-lights.jpg",
-        "caption": "زينة الإضاءة داخل الكنيسة"
-      },
-      {
-        "photo": "11-hero-interior-C7w-IzIV.jpg",
-        "caption": "الهيكل والأيقونات"
+        "photo": "8-church-interior-wide.jpg",
+        "caption": "داخل الكنيسة"
       }
     ]
   },
@@ -491,5 +487,19 @@
         "icon": "users"
       }
     ]
+  },
+  "aboutMore": {
+    "button": "تعرف أكتر على كنيستنا",
+    "title": "تعرف أكتر على كنيستنا",
+    "storyTitle": "عن الكنيسة",
+    "story": [
+      "نص مؤقت: هنا تُكتب قصة الكنيسة كاملة."
+    ],
+    "altarsTitle": "المذابح المقدسة بالكنيسة",
+    "altars": [
+      "نص مؤقت: هنا تُكتب أسماء المذابح المقدسة بالكنيسة."
+    ],
+    "priestsTitle": "الآباء الكهنة",
+    "galleryTitle": "معرض الصور"
   }
 }
